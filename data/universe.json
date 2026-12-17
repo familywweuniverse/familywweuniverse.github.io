@@ -1,0 +1,448 @@
+{
+  "season": 1,
+  "draftStatus": "Pending",
+  "superstars": [
+    {
+      "name": "AJ Styles",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Alexa Bliss",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Becky Lynch",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Bianca Belair",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Blake Monroe",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Charlotte Flair",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Danhausen",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Dragon Lee",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "El Grande Americano",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Jacob Fatu",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Jey Uso",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Jimmy Uso",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Kelly Kelly",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Lash Legend",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Maxxine Dupri",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "The Miz",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Nikkita Lyons",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Oba Femi",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Penta",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Rey Fénix",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Rey Mysterio",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Roman Reigns",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Seth Rollins",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Shinsuke Nakamura",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Solo Sikoa",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Thea Hail",
+      "brand": "raw",
+      "legacy": 0
+    },
+    {
+      "name": "Angelo Dawkins",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Brutus Creed",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Chad Gable",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Chelsea Green",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Cody Rhodes",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Damian Priest",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Demon Finn Bálor",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Ethan Page",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Finn Bálor",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Gunther",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "IYO SKY",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Jaida Parker",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Je’Von Evans",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Jelly Roll",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Julius Creed",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Kevin Owens",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "LA Knight",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Liv Morgan",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Lola Vice",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Montez Ford",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "R-Truth",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Randy Orton",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Raquel Rodriguez",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Rhea Ripley",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Ricky Saints",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Sami Zayn",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Sheamus",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Sol Ruca",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Trick Williams",
+      "brand": "smackdown",
+      "legacy": 0
+    },
+    {
+      "name": "Andre Chase",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "AZM",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Brooks Jensen",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Channing \"Stacks\" Lorenzo",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Charlie Dempsey",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Fallon Henley",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Hank Walker",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "HOOK",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Izzi Dame",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Jacy Jayne",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Josh Briggs",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Julia Hart",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Jungle Boy",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Karmen Petrovic",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Kelani Jordan",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Kyle Fletcher",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Leon Slater",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Lexis King",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Mascara Dorada",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Myles Borne",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Noam Dar",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Shawn Spears",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Tank Ledger",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Tatum Paxley",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Tavion Heights",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Tony D'Angelo",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Wendy Choo",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Wren Sinclair",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Zaria",
+      "brand": "nxt",
+      "legacy": 0
+    },
+    {
+      "name": "Zilla Fatu",
+      "brand": "nxt",
+      "legacy": 0
+    }
+  ],
+  "championships": [
+    {
+      "name": "World Championship",
+      "brand": "Shared",
+      "champion": null
+    },
+    {
+      "name": "Intercontinental Championship",
+      "brand": "RAW",
+      "champion": null
+    },
+    {
+      "name": "United States Championship",
+      "brand": "SmackDown",
+      "champion": null
+    }
+  ]
+}
